@@ -1,0 +1,32 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background-color: blue;
+  height: 50px;
+  .logo {
+    color: white;
+    font-size: 25px;
+  }
+  .links {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+  }
+}
+
+.task {
+  margin-top: 10px;
+  background-color: bisque;
+}

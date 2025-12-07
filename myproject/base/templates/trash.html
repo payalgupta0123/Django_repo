@@ -1,0 +1,19 @@
+{% extends 'main.html' %}
+{% block content %}
+<center>
+    <h2>All trash</h2>
+    <a href="{% url 'clear_all' %}">clear all</a>
+    <a href="{% url 'restore_all' %}">restore all</a>
+    {% for i in data %}
+    <div class="task">
+        <h4>{{i.title}}</h4>
+        <h4>{{i.desc}}</h4>
+        <h4>
+            <a href="">restore</a>
+            <a href="">delete</a>
+        </h4>
+    </div>
+    {% endfor %}
+
+</center>
+{% endblock content %}

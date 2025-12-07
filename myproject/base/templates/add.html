@@ -1,0 +1,15 @@
+{% extends 'main.html' %}
+{% block content %}
+<center>
+    <h2>Add Task</h2>
+    <form action="" method="POST">
+        {% csrf_token %}
+        <label>Title</label>
+        <input type="text" name="title"><br>
+        <label>Desc</label>
+        <input type="text" name="desc"> <br>
+        <input type="submit">
+    </form>
+</center>
+
+{% endblock content %}

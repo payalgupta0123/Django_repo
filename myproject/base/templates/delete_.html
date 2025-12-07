@@ -1,0 +1,12 @@
+{% extends 'main.html' %}
+{% block content %}
+<div class="home">
+    <center>
+        <h2>Are you sure want to delete record ? --- {{data.title}}</h2>
+        <h2>
+            <a href="{% url 'delete_' data.id %}">confirmdelete</a>
+            <a href="{% url 'home' %}">cancel</a>
+        </h2>
+    </center>
+</div>
+{% endblock content %}

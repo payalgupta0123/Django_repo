@@ -1,0 +1,14 @@
+{% extends 'main.html' %}
+{% block content %}
+<center>
+    <h2>home page</h2>
+    <!-- <h2>{{data}}</h2> -->
+    {% for i in data %}
+    <h4>{{i.id}}</h4>
+    <h4>{{i.title}}</h4>
+    <h4>{{i.desc}}</h4>
+    <a href="{% url 'update' i.id %}">update</a>
+    <a href="{% url 'confirm_delete' i.id %}">Delete</a>
+    {% endfor %}
+</center>
+{% endblock content %}
